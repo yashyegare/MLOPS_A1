@@ -1,0 +1,5 @@
+outs:
+- md5: 7d0092a5640d1caca28d821175a4863c
+  size: 3894
+  hash: md5
+  path: currency.csv
