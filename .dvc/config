@@ -1,0 +1,6 @@
+[core]
+    remote = local
+['remote "localstore"']
+    url = C:/Program Files/Git/dvc-storage
+['remote "local"']
+    url = ../dvc-storage
